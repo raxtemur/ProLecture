@@ -1,0 +1,18 @@
+{
+  "uploaded_archive_sha256": "f2afdb9a730e290eeb357500f9695bb198bed4dae9a13159ce3fd27737dc4131",
+  "files": {
+    "spectra/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "spectra/models/offline_vlm.py": "6f4b2e9b117a0a6e533198ea4b51b068dc9cfb37a002a44d4533ef579129959b",
+    "spectra/models/qwen3vl_offline.py": "6fa19de72bd4dfd3a382abb30591617af14686f1a98ac6caca7a32d3030fd813",
+    "spectra/schema/serialize.py": "0307fea6590f0cda25421bb8865c0d541127a75c201c94b5e124a629dbe1a110",
+    "spectra/schema/__init__.py": "b20a4032934e2b1bf15abfa2f29aeed78dbb61e048b55d17271351a2b8f1ae7e",
+    "spectra/schema/omni_chunk.py": "53434cf2973be0593495659d24ca4d0cae99ad10db64143a48a7d905d0ce643d",
+    "spectra/schema/utterance_join.py": "c08a65bceb783c04754ab76a12e72478a683ba2ad6be86dd13c0a0063968583f",
+    "spectra/schema/trigger_spec.py": "62c90738235d5e85100b7873f22e432dec392d6961c9a5b776859e522ddaf952",
+    "spectra/schema/query_resolution.py": "5ab084c752dff52a3df1087704c7ed6c0c6722670c00c844bd033d7365655e63",
+    "spectra/schema/mcq.py": "1a8e02c1516c0d1c77dfc3036c8b60ac9c4c06a4dd9fa470311144ac2a1ed0ee",
+    "spectra/schema/model_response.py": "37e7b643e45b912c72f9b072ba651787f89f1533a080f4470e767c29603ddf1d",
+    "spectra/schema/placeholder.py": "ff11a2e5a327c6fb8f687e43125deb46da3a5b183ceedc2406bf823f4fe99b7c"
+  },
+  "adapter_policy": "Unmodified uploaded Qwen3VLOfflineModel; custom runner for frozen temporal recall conditions, not stock polling_sim benchmark metrics."
+}

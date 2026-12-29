@@ -1,0 +1,8 @@
+-r requirements.txt
+# Separate environment from requirements-gpu.txt (Transformers 4).
+torch==2.9.0
+torchvision==0.24.0
+transformers==5.4.0
+accelerate
+huggingface-hub
+safetensors
