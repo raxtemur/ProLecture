@@ -1,0 +1,8 @@
+-r requirements.txt
+# Original environment used the cu126 builds of torch and torchvision.
+torch==2.9.0
+torchvision==0.24.0
+transformers==4.57.1
+accelerate==1.2.1
+qwen-vl-utils==0.0.14
+huggingface-hub==0.36.2
